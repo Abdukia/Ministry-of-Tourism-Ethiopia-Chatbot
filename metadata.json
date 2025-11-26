@@ -1,0 +1,9 @@
+{
+  "name": "Ministry of Tourism  Visit Ethiopia AI",
+  "description": "The official AI companion for the Ministry of Tourism Ethiopia. Features intelligent chat, real-time voice guidance, live map data, and travel photo editing.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
