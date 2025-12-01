@@ -1,9 +1,7 @@
 export enum AppMode {
   HOME = 'HOME',
   CHAT = 'CHAT',
-  EXPLORE = 'EXPLORE', // Search & Maps Grounding
-  VOICE = 'VOICE', // Live API
-  PHOTO = 'PHOTO' // Image Editing
+  VOICE = 'VOICE'
 }
 
 export enum Sender {
@@ -24,9 +22,12 @@ export interface Message {
   text: string;
   sender: Sender;
   timestamp: Date;
-  // For Grounding
   groundingLinks?: { title: string; uri: string }[];
-  mapLocation?: { title: string; uri: string; reviewSnippet?: string }[];
-  // For Image Editing
-  imageUrl?: string;
+  mapLocation?: any[];
+}
+
+export interface LeadInfo {
+  name: string;
+  email: string;
+  interest: string;
 }

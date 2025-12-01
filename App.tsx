@@ -2,8 +2,6 @@ import React, { useState } from 'react';
 import Navigation from './components/Navigation';
 import ChatConcierge from './components/ChatConcierge';
 import LiveVoice from './components/LiveVoice';
-import ImageEditor from './components/ImageEditor';
-import ExploreGrounding from './components/ExploreGrounding';
 import Dashboard from './components/Dashboard';
 import { AppMode } from './types';
 
@@ -16,12 +14,8 @@ const App: React.FC = () => {
         return <Dashboard setMode={setMode} />;
       case AppMode.CHAT:
         return <ChatConcierge />;
-      case AppMode.EXPLORE:
-        return <ExploreGrounding />;
       case AppMode.VOICE:
         return <LiveVoice />;
-      case AppMode.PHOTO:
-        return <ImageEditor />;
       default:
         return <Dashboard setMode={setMode} />;
     }
